@@ -33,7 +33,7 @@
 		"es-toolkit": "^1.53.0",
 		"p-queue": "^10.0.0",
 		"tough-cookie": "^6.0.2",
-		"ws": "^8.22.0",
+		"ws": "^8.23.0",
 		"zod": "^4.6.7"
 	},
 	"devDependencies": {
