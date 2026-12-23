@@ -30,7 +30,7 @@
 		"@companion-module/base": "~2.2.2",
 		"axios": "^1.21.0",
 		"axios-cookiejar-support": "^7.0.0",
-		"es-toolkit": "^1.53.0",
+		"es-toolkit": "^1.53.1",
 		"p-queue": "^10.0.0",
 		"tough-cookie": "^6.0.2",
 		"ws": "^8.23.0",
